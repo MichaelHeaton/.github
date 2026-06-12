@@ -1,0 +1,6 @@
+{
+  "name": "Lint – pre-commit",
+  "description": "Run pre-commit hooks on push and PRs. Uses checkout v6 (Node 24 native).",
+  "iconName": "code",
+  "categories": ["Code Quality"]
+}

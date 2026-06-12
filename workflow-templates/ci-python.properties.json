@@ -1,0 +1,6 @@
+{
+  "name": "CI – Python",
+  "description": "Standard Python CI: checkout (Node 24 / v6), setup-python 3.12, make install/lint/test.",
+  "iconName": "python",
+  "categories": ["Python"]
+}
